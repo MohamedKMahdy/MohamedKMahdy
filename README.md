@@ -8,13 +8,13 @@ My MSc research at the Technical University of Munich explores how AI agents can
 
 ## BIMplusAI
 
-I publish [BIMplusAI](https://bimplusai.com/), a free newsletter and project showcase for people working with BIM and AI. Here are three practical guides to start with.
+I publish [BIMplusAI](https://bimplusai.com/), a free newsletter and project showcase for people working with BIM and AI. Try these worked examples from my tools.
 
-- [Check IFC models before a handover](https://bimplusai.com/guides/ifc-model-checklist)
-- [Plan a batch export in Revit](https://bimplusai.com/guides/revit-batch-export)
-- [Use AI to triage BIM issues](https://bimplusai.com/guides/ai-bim-issue-triage)
+- [Clash Matrix · Prove a clash rule survives test merging](https://bimplusai.com/guides/clash-matrix-rule-precedence)
+- [BIM Batch · Tell a clean comparison from a missing baseline](https://bimplusai.com/guides/bim-batch-change-baseline)
+- [Coordinate Check · Trace a doubled offset in an IFC federation](https://bimplusai.com/guides/coordinate-check-ifc-offset)
 
-[All my guides](https://bimplusai.com/authors/mohamedkmahdy)
+[All my tutorials](https://bimplusai.com/authors/mohamedkmahdy)
 
 ## Elsewhere
 
